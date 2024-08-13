@@ -1,11 +1,10 @@
 <script setup lang="ts">
-const route = useRoute()
+
 </script>
 
 <template>
-  <div>
-    <h1>Nuxt Routing set up successfully!</h1>
-    <p>Current route: {{ route.path }}</p>
-    <a href="https://nuxt.com/docs/getting-started/routing" target="_blank">Learn more about Nuxt Routing</a>
-  </div>
+
+  <h1>Dies wird die zukünftige HomePage</h1>
+  <NuxtLink to="/2048">Zu 2048</NuxtLink>
+
 </template>
