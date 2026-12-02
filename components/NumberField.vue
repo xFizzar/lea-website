@@ -59,16 +59,14 @@ const colors2: string[] = [
 
 // 2 4 8 16 32 64 128 256 512 1024 2048
 
-let display : number = Math.pow(2, props.display_number)
-
 
 </script>
 
 <template>
 
 
-  <div id="field" :style="{ backgroundColor: colors2.at(display_number) }" v-if="display_number !== 0">
-    <span id="text">{{display}}</span>
+  <div id="field" :style="{ backgroundColor: colors2.at(Math.sqrt(display_number)) }" v-if="display_number !== 0">
+    <span id="text">{{display_number}}</span>
   </div>
   <EmptyField v-else />
 
