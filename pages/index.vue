@@ -4,7 +4,7 @@ const links = [
   {
     title: '2048',
     description: 'Play the classic number puzzle game.',
-    to: '/2048',
+    to: '/20482',
     icon: '🎮',
     color: 'purple'
   },
