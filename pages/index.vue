@@ -35,6 +35,13 @@ const links = [
     to: '/TurtleGalaxy',
     icon: '🌌',
     color: 'purple'
+  },
+  {
+    title: 'Sakura Tree',
+    description: 'A tree made with CV2 converted to JS.',
+    to: '/SakuraPage',
+    icon: '🌸',
+    color: 'pink'
   }
 ]
 </script>
