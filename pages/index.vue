@@ -21,6 +21,20 @@ const links = [
     to: '/AsciiFlowerPage',
     icon: '💐',
     color: 'green'
+  },
+  {
+    title: 'Simple Flower',
+    description: 'A Flower made with Python Turtle converted to JS.',
+    to: '/TurtleFlower',
+    icon: '🌸',
+    color: 'blue'
+  },
+  {
+    title: 'Cosmic Galaxy',
+    description: 'A Galaxy made with Python Turtle converted to JS.',
+    to: '/TurtleGalaxy',
+    icon: '🌌',
+    color: 'purple'
   }
 ]
 </script>
@@ -238,6 +252,10 @@ h1 span {
 
 .theme-green .card-icon {
   background: #e9f6ed;
+}
+
+.theme-blue .card-icon {
+  background: #c5dcf8;
 }
 
 footer {
